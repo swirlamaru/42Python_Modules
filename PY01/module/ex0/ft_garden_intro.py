@@ -8,4 +8,6 @@ class Plant:
 if __name__ == "__main__":
     plant = Plant("Rose", "25cm", 30)
     print("=== Welcome to My Garden ===")
-    print(f"Plant: {plant.name}\n" f"Height: {plant.height}\n" f"Age: {plant.age} days")
+    print(f"""Plant: {plant.name}
+    Height: {plant.height}
+    Age: {plant.age} days""")
